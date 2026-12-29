@@ -1,0 +1,55 @@
+{
+  "name": "@datadock-labs/webhook-hmac-money-gate",
+  "version": "1.0.0",
+  "description": "Offline webhook HMAC, timing-safe comparison, replay-guard, idempotency & IEEE-754 financial money-math security gate. Zero dependencies, zero egress.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "webhook-money-gate": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "webhook",
+    "hmac",
+    "stripe",
+    "shopify",
+    "github-webhooks",
+    "slack",
+    "twilio",
+    "paddle",
+    "paypal",
+    "money-math",
+    "fintech",
+    "idempotency",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/webhook-hmac-money-gate.git"
+  },
+  "homepage": "https://datadock-labs.github.io/",
+  "bugs": {
+    "url": "https://datadock-labs.github.io/support.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
